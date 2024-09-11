@@ -10,7 +10,7 @@
   </div>
 </template>
 ```
-###  ページファイルから指定する方法
+### ページファイルから指定する方法
 ```
 <script setup>
 definePageMeta({ layout: 'foo' })
@@ -55,7 +55,7 @@ export default {
 }
 ```
 
-##plugins
+## plugins
 - ライブラリやパッケージの利用に使用する
 - ファイルを自動的に読み込み、Vueアプリケーションの作成時にロードする
 - サーバーサイドでのみロードとする場合はファイル名に .serverを追加
