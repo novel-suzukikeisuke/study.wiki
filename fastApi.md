@@ -79,3 +79,13 @@ def update_item(item_id: int, item: Item):
     return {"item_name": item.name, "item_id": item_id}
 ```
 - 型定義の時にNoneをつけると必須ではなくなる。
+
+> Union
+```
+class User(BaseModel):
+    username: str
+    email: Union[str, None] = None //string型か空の値のみ許可される
+    full_name: Union[str, None] = None //string型か空の値のみ許可される
+    disabled: Union[bool, None] = None //boolean型か空の値のみ許可される
+
+```
