@@ -41,7 +41,8 @@ def read_item(item_id: int, q: str = None):
 ## fastAPI　OAuth
 - トークンベースの認証・認可を可能とする
 - アクセス許可の範囲を指定し、アプリケーションがどのリソースにアクセスできるかを制限することができる
-- ユーザーが他のサービス（例: Google, GitHub）のアカウントを使って自分のアプリケーションにログインしたり、外部のAPIに安全にアクセスさせることが可能になる
+- OAuthは複数のSNSやWebサービスを連携して動作させるための仕組み
+  - TwitterとFacebookを連携し、Twitterでつぶやいた内容をFacebookで自動的に投稿する、といったことを実現できる
 - 参考URL : https://www.tdk.com/ja/tech-mag/knowledge/147#:~:text=OAuth%E3%81%A8%E3%81%AF%E3%80%81%E8%A4%87%E6%95%B0%E3%81%AE,%E9%80%A3%E5%8B%95%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%AE%E3%81%A7%E3%81%99%E3%80%82
 
 > python-jose のインストール
